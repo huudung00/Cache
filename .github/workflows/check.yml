@@ -3,7 +3,7 @@ name: HUST Event Monitor
 on:
   workflow_dispatch:
   schedule:
-    - cron: '*/10 * * * *' # Tự động kiểm tra mỗi 10 phút
+    - cron: '*/5 * * * *' # Tự động kiểm tra mỗi 5 phút
 
 permissions:
   contents: write
