@@ -1,0 +1,37 @@
+name: HUST Event Monitor
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/10 * * * *' # Tự động kiểm tra mỗi 10 phút
+
+permissions:
+  contents: write
+
+jobs:
+  check-events:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install requests
+        run: pip install requests
+
+      - name: Run monitor
+        env:
+          HUST_USER: ${{ secrets.HUST_USER }}
+          HUST_TOKEN: ${{ secrets.HUST_TOKEN }}
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: python monitor.py
+
+      - name: Save state
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add seen_ids.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update event IDs" && git push)
