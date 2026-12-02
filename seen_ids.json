@@ -1,26 +1,98 @@
-[
-  22,
-  23,
-  24,
-  25,
-  26,
-  27,
-  28,
-  30,
-  29,
-  33,
-  31,
-  34,
-  32,
-  36,
-  35,
-  37,
-  38,
-  39,
-  40,
-  41,
-  43,
-  44,
-  45,
-  42
-]
+{
+  "22": {
+    "has_slot": false,
+    "capacity": 100
+  },
+  "23": {
+    "has_slot": false,
+    "capacity": 50
+  },
+  "24": {
+    "has_slot": false,
+    "capacity": 50
+  },
+  "25": {
+    "has_slot": false,
+    "capacity": 100
+  },
+  "26": {
+    "has_slot": false,
+    "capacity": 70
+  },
+  "27": {
+    "has_slot": false,
+    "capacity": 300
+  },
+  "28": {
+    "has_slot": false,
+    "capacity": 50
+  },
+  "30": {
+    "has_slot": false,
+    "capacity": 80
+  },
+  "29": {
+    "has_slot": false,
+    "capacity": 70
+  },
+  "33": {
+    "has_slot": false,
+    "capacity": 100
+  },
+  "31": {
+    "has_slot": false,
+    "capacity": 1000
+  },
+  "34": {
+    "has_slot": false,
+    "capacity": 100
+  },
+  "32": {
+    "has_slot": false,
+    "capacity": 1000
+  },
+  "36": {
+    "has_slot": false,
+    "capacity": 100
+  },
+  "35": {
+    "has_slot": false,
+    "capacity": 200
+  },
+  "37": {
+    "has_slot": false,
+    "capacity": 200
+  },
+  "38": {
+    "has_slot": false,
+    "capacity": 400
+  },
+  "39": {
+    "has_slot": false,
+    "capacity": 400
+  },
+  "40": {
+    "has_slot": false,
+    "capacity": 300
+  },
+  "41": {
+    "has_slot": false,
+    "capacity": 100
+  },
+  "43": {
+    "has_slot": false,
+    "capacity": 250
+  },
+  "44": {
+    "has_slot": false,
+    "capacity": 50
+  },
+  "45": {
+    "has_slot": false,
+    "capacity": 50
+  },
+  "42": {
+    "has_slot": false,
+    "capacity": 300
+  }
+}
