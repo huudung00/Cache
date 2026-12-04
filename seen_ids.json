@@ -88,7 +88,7 @@
     "capacity": 50
   },
   "46": {
-    "has_slot": true,
+    "has_slot": false,
     "capacity": 100
   },
   "45": {
