@@ -100,7 +100,7 @@
     "capacity": 100
   },
   "47": {
-    "has_slot": false,
+    "has_slot": true,
     "capacity": 1000
   }
 }
