@@ -1,106 +1,106 @@
 {
   "23": {
     "has_slot": false,
-    "capacity": 50
+    "had_ticket": false
   },
   "24": {
     "has_slot": false,
-    "capacity": 50
+    "had_ticket": false
   },
   "25": {
     "has_slot": false,
-    "capacity": 100
+    "had_ticket": false
   },
   "26": {
     "has_slot": false,
-    "capacity": 70
+    "had_ticket": true
   },
   "27": {
     "has_slot": false,
-    "capacity": 300
+    "had_ticket": false
   },
   "28": {
     "has_slot": false,
-    "capacity": 50
+    "had_ticket": false
   },
   "30": {
     "has_slot": false,
-    "capacity": 80
+    "had_ticket": false
   },
   "29": {
     "has_slot": false,
-    "capacity": 70
+    "had_ticket": false
   },
   "33": {
     "has_slot": false,
-    "capacity": 100
+    "had_ticket": false
   },
   "31": {
     "has_slot": false,
-    "capacity": 1000
+    "had_ticket": false
   },
   "34": {
     "has_slot": false,
-    "capacity": 100
+    "had_ticket": false
   },
   "32": {
     "has_slot": false,
-    "capacity": 1000
+    "had_ticket": false
   },
   "36": {
     "has_slot": false,
-    "capacity": 100
+    "had_ticket": false
   },
   "35": {
     "has_slot": false,
-    "capacity": 200
+    "had_ticket": false
   },
   "37": {
     "has_slot": false,
-    "capacity": 200
+    "had_ticket": false
   },
   "38": {
     "has_slot": false,
-    "capacity": 400
+    "had_ticket": false
   },
   "39": {
     "has_slot": false,
-    "capacity": 400
+    "had_ticket": false
   },
   "40": {
     "has_slot": false,
-    "capacity": 300
+    "had_ticket": false
   },
   "41": {
     "has_slot": false,
-    "capacity": 100
+    "had_ticket": false
   },
   "43": {
     "has_slot": false,
-    "capacity": 250
+    "had_ticket": true
   },
   "44": {
     "has_slot": false,
-    "capacity": 50
+    "had_ticket": false
   },
   "46": {
     "has_slot": false,
-    "capacity": 100
+    "had_ticket": false
   },
   "45": {
     "has_slot": false,
-    "capacity": 50
+    "had_ticket": false
   },
   "42": {
     "has_slot": false,
-    "capacity": 300
+    "had_ticket": false
   },
   "48": {
     "has_slot": false,
-    "capacity": 100
+    "had_ticket": false
   },
   "47": {
     "has_slot": false,
-    "capacity": 1000
+    "had_ticket": true
   }
 }
