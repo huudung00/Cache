@@ -106,6 +106,6 @@
     }
   },
   "ignored_cancelled": [],
-  "resnag_cancelled": true,
-  "tg_last_update_id": 774866642
+  "resnag_cancelled": false,
+  "tg_last_update_id": 774866644
 }
