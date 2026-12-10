@@ -19,7 +19,10 @@ HEADERS = {
 }
 
 def send_discord_message(content):
-    requests.post(DISCORD_WEBHOOK, json={"content": content}, timeout=15)
+    try:
+        requests.post(DISCORD_WEBHOOK, json={"content": content}, timeout=15)
+    except Exception as e:
+        print(f"Lỗi gửi Discord: {e}")
 
 def register_event(event_id):
     reg_payload = {
@@ -29,17 +32,38 @@ def register_event(event_id):
         "Token": TOKEN,
         "UserName": USERNAME
     }
-    resp = requests.post(REGISTER_URL, json=reg_payload, headers=HEADERS, timeout=20)
-    return resp.json()
+    try:
+        resp = requests.post(REGISTER_URL, json=reg_payload, headers=HEADERS, timeout=20)
+        if resp.status_code != 200:
+            return {"RespCode": -1, "Message": f"Web lỗi HTTP {resp.status_code}"}
+        return resp.json()
+    except requests.exceptions.RequestException as e:
+        return {"RespCode": -1, "Message": f"Lỗi kết nối mạng: {e}"}
+    except ValueError:
+        return {"RespCode": -1, "Message": "Server trả về dữ liệu không phải JSON (có thể đang bảo trì)"}
 
 def run():
-    resp = requests.post(
-        GET_EVENTS_URL,
-        json={"Token": TOKEN, "UserName": USERNAME},
-        headers=HEADERS,
-        timeout=20
-    )
-    data = resp.json()
+    try:
+        resp = requests.post(
+            GET_EVENTS_URL,
+            json={"Token": TOKEN, "UserName": USERNAME},
+            headers=HEADERS,
+            timeout=20
+        )
+    except requests.exceptions.RequestException as e:
+        print(f"⚠️ Không thể kết nối tới cổng CTSV (mạng lỗi hoặc timeout): {e}")
+        return
+
+    # Kiểm tra trường hợp Web Not Found (404), bảo trì (502/503) hoặc lỗi server (500)
+    if resp.status_code != 200:
+        print(f"⚠️ Cổng CTSV đang gặp sự cố hoặc bảo trì (HTTP {resp.status_code}). Bỏ qua lượt quét này.")
+        return
+
+    try:
+        data = resp.json()
+    except ValueError:
+        print("⚠️ Phản hồi từ server CTSV không phải định dạng JSON (có thể trang đang bảo trì/chuyển hướng).")
+        return
 
     # Kiểm tra Token hết hạn
     if data.get("RespCode") != 0:
