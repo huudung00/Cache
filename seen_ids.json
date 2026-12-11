@@ -105,9 +105,7 @@
       "had_ticket": false
     }
   },
-  "ignored_cancelled": [
-    "49"
-  ],
-  "resnag_cancelled": false,
-  "tg_last_update_id": 774866647
+  "ignored_cancelled": [],
+  "resnag_cancelled": true,
+  "tg_last_update_id": 774866648
 }
