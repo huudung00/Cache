@@ -102,10 +102,12 @@
     },
     "49": {
       "has_slot": false,
-      "had_ticket": true
+      "had_ticket": false
     }
   },
-  "ignored_cancelled": [],
+  "ignored_cancelled": [
+    "49"
+  ],
   "resnag_cancelled": false,
   "tg_last_update_id": 774866647
 }
