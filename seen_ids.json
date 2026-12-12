@@ -101,8 +101,8 @@
       "had_ticket": false
     },
     "49": {
-      "has_slot": false,
-      "had_ticket": false
+      "has_slot": true,
+      "had_ticket": true
     }
   },
   "ignored_cancelled": [],
