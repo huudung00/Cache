@@ -94,7 +94,7 @@
     },
     "49": {
       "has_slot": false,
-      "had_ticket": true
+      "had_ticket": false
     }
   }
 }
