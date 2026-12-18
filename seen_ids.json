@@ -99,6 +99,10 @@
     "49": {
       "has_slot": false,
       "had_ticket": false
+    },
+    "51": {
+      "has_slot": true,
+      "had_ticket": false
     }
   }
 }
