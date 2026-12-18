@@ -101,7 +101,11 @@
       "had_ticket": false
     },
     "51": {
-      "has_slot": true,
+      "has_slot": false,
+      "had_ticket": false
+    },
+    "52": {
+      "has_slot": false,
       "had_ticket": false
     }
   }
