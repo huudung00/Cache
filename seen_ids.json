@@ -110,7 +110,7 @@
     },
     "54": {
       "has_slot": true,
-      "had_ticket": false
+      "had_ticket": true
     }
   }
 }
