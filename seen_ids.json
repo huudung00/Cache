@@ -1,9 +1,5 @@
 {
   "events": {
-    "28": {
-      "has_slot": false,
-      "had_ticket": false
-    },
     "30": {
       "has_slot": false,
       "had_ticket": false
